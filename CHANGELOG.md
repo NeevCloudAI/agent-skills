@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `neev-sandbox-quickstart` — one-prompt setup that adds sandboxes to an app or agent. Covers sandboxes only, not GPUs, VMs or other platform resources. Detects the language and agent framework, installs SDK 0.9.0, keeps credentials out of chat, picks the framework adapter and a sandbox lifetime, writes the integration with safe defaults (no internet beyond named hosts, key server-side only, fatal errors stop the run), and proves it with a smoke test the user approves.
+
 ## 1.1.0
 
 - `neev-cli` — matched to neev-cli 0.8.x. Drops `exec --stream`, which the CLI rejects (output already streams), and replaces the deprecated `sandbox restore` with `sandbox rollback`. Adds the `create` flags, resizing and egress with `sandbox update`, `fork --name`, waiting for a snapshot before rolling back, SSH access through `ssh-config`, and output formats. Says that `exec` runs no shell, so pipes and `&&` need `sh -c`, that `update --allow` replaces the egress policy instead of adding to it, that a sandbox's state is `phase` (not `status`), and that `delete` and `rollback` with no terminal abort with exit 0 unless given `--yes`.
