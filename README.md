@@ -39,11 +39,21 @@ Manifests are provided for Claude Code, Codex, and Cursor, plus a generic one fo
 
 | Skill | Use it for |
 |---|---|
+| `neev-sandbox-quickstart` | **Start here for sandboxes.** One prompt adds them to your app or agent: installs the SDK, sets up credentials, picks the integration for your framework, writes the code, and tests it |
 | `neev-cli` | Installing and signing in, choosing an organization and project, sandbox lifecycle, and running files, commands, and processes from a shell or CI |
 | `neev-sdk` | Building against NeevCloud from TypeScript or Python — sandboxes, files, commands, processes, preview URLs, and network egress |
 | `neev-sandbox-mcp` | Connecting Claude Code, Cursor, Codex, Claude Desktop, or any MCP client to a sandbox over MCP, with the API key kept out of chat and config files, and working in it through native tools |
 
 ## Getting Started
+
+Paste this into your coding agent from your project folder:
+
+```text
+Set up a NeevCloud sandbox in this project: npx -y skills add NeevCloudAI/agent-skills -g --all
+```
+
+Once the skills are installed, `Set up a NeevCloud sandbox` is enough.
+
 
 If you are setting up NeevCloud for the first time, the [Set Up with Your Coding Agent](https://docs.ai.neevcloud.com/agentic-studio/overview/agent-onboarding) guide has a prompt you can paste into your agent that installs these skills, installs the CLI, and walks you through sign-in.
 
