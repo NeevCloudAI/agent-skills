@@ -34,7 +34,7 @@ jobs:
         run: |
           set -euo pipefail
           npx -y skills list . | tee /tmp/skills.txt
-          for skill in neev-cli neev-sdk neev-sandbox-mcp; do
+          for skill in neev-sandbox-quickstart neev-sandbox-integrate neev-cli neev-sdk neev-sandbox-mcp; do
             grep -q "$skill" /tmp/skills.txt || { echo "registry CLI did not list $skill"; exit 1; }
           done
       - name: Create the release
