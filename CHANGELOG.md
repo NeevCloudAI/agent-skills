@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- `neev-sandbox-quickstart` — now the fast path: connects the coding agent it runs in (Claude Code, Cursor or Codex) to a sandbox over MCP. Checks the API key without printing it, writes the config with the key kept in the environment, verifies the connection after a restart, and runs a first command once the user approves creating the sandbox. No SDK, CLI or sign-in.
+- `neev-sandbox-integrate` — new. Takes over adding sandboxes to an app's or agent's code, which `neev-sandbox-quickstart` did in 1.1.0: installs the SDK, picks the framework adapter and sandbox lifetime, writes the integration and smoke-tests it.
+- Both skills are listed in the Cursor manifest and checked by CI.
+
 ## 1.1.0
 
 - `neev-sandbox-quickstart` — one-prompt setup that adds sandboxes to an app or agent. Covers sandboxes only, not GPUs, VMs or other platform resources. Detects the language and agent framework, installs SDK 0.9.0, keeps credentials out of chat, picks the framework adapter and a sandbox lifetime, writes the integration with safe defaults (no internet beyond named hosts, key server-side only, fatal errors stop the run), and proves it with a smoke test the user approves.

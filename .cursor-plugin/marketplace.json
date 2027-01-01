@@ -6,6 +6,16 @@
   },
   "plugins": [
     {
+      "name": "neev-sandbox-quickstart",
+      "description": "The NeevCloud sandbox quickstart connects the agent you are running in to a sandbox over MCP in a few minutes, with the API key kept in the environment, and proves it with a first command.",
+      "source": "./skills/neev-sandbox-quickstart"
+    },
+    {
+      "name": "neev-sandbox-integrate",
+      "description": "The NeevCloud sandbox integration skill adds sandboxes to your app's or agent's code: it installs the SDK, picks the adapter for your agent framework, writes the integration, and tests it.",
+      "source": "./skills/neev-sandbox-integrate"
+    },
+    {
       "name": "neev-sdk",
       "description": "The NeevCloud SDK skill lets your agent create sandboxes from TypeScript or Python, write files, run commands and long-running processes, expose a port to get a public preview URL, and control what the sandbox can reach on the network.",
       "source": "./skills/neev-sdk"

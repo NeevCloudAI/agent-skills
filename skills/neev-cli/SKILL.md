@@ -3,7 +3,7 @@ name: neev-cli
 description: Manage NeevCloud sandboxes from the command line with neev-cli — install and sign in, pick an organization and project, create, pause, snapshot and roll back sandboxes, control their network egress, and run files, commands, and processes inside them. Use when setting up NeevCloud, troubleshooting authorization errors, or driving sandboxes from a shell or CI.
 metadata:
   author: neevcloud
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # neev-cli

@@ -31,11 +31,11 @@ jobs:
       - name: Frontmatter, manifest JSON, and version consistency
         run: python3 scripts/validate.py
       # The install path users are told to run. If the registry CLI cannot discover
-      # both skills here, `skills add` will not find them either.
+      # every skill here, `skills add` will not find them either.
       - name: Skills are discoverable by the registry CLI
         run: |
           set -euo pipefail
           npx -y skills list . | tee /tmp/skills.txt
-          for skill in neev-cli neev-sdk neev-sandbox-mcp; do
+          for skill in neev-sandbox-quickstart neev-sandbox-integrate neev-cli neev-sdk neev-sandbox-mcp; do
             grep -q "$skill" /tmp/skills.txt || { echo "registry CLI did not list $skill"; exit 1; }
           done
